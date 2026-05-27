@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatoruecrypt",
+        "uuid": 16794252,
+        "checksum": "km1em2"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
